@@ -63,32 +63,116 @@
 }
 
 
-.mb-80 {
-  margin-bottom: 80px;
-}
+.mb-80 { margin-bottom: 80px;}
+.mb-40{ margin-bottom: 40px;}
 
 
 
 
 
 .art-list{
-padding-left: 16px;
+padding-left: 25px;
 }
 
 .list-item{
-margin-bottom: 14px;
+margin-bottom: 12px;
+}
+
+.list-item::marker{
+  color: #3596ED;
+  font-size: 22px;
+
+
 }
 
 
 
-.vi{
-    margin-bottom: 40px;
 
-}
 
 
 .vi , .heroimage {
   width: 100%;
 }
+
+
+
+.art-dec-wrap{
+  position: relative;
+
+}
+
+.art-dec-wrap::before{
+position: absolute;
+z-index: -1;
+
+
+  content: "";
+  background: url("../assets/decor-squares.svg") no-repeat;
+  width: 528px;
+  height: 48px;
+}
+
+
+.art-dec-wrap-left::before{
+  top: 100px;
+  left: -350px;
+}
+
+.art-dec-wrap-right::before{
+right: -350px;
+bottom: 136px;
+}
+
+
+button{
+border: none;
+background-color: transparent;
+
+}
+
+.artic-play-butt{
+
+  width: 60px;
+  height: 60px;
+  background-color:#3596ED;
+  border-radius: 100px;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate( -50% , -50%);
+
+
+  /* triangle centering */
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+}
+
+
+/* the play triangle */
+.artic-play-butt::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 12px 0 12px 20px; 
+  border-color: transparent transparent transparent rgb(214, 214, 214);
+  
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
