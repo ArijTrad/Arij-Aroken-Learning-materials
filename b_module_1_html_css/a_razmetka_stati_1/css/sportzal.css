@@ -62,6 +62,9 @@
 
 }
 
+.art-text:last-child{
+      margin-bottom: 0px;
+}
 
 .mb-80 { margin-bottom: 80px;}
 .mb-40{ margin-bottom: 40px;}
@@ -74,7 +77,7 @@
 padding-left: 25px;
 }
 
-.list-item{
+.list-item:not(:last-child){
 margin-bottom: 12px;
 }
 
