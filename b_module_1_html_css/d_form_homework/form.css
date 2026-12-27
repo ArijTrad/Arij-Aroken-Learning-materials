@@ -22,7 +22,7 @@ body {
 
 
 
-#form-a {
+#form-a , #form-b{
   border: 1px solid #333;
   border-radius: 8px;
   max-width: 300px;
